@@ -13,11 +13,11 @@ You can also define some options _by menu item_:
 
 Example:
 ```
-'Install & run¤_open_¤' 'Screenshots' 'FAQ'
+'Install & run|_open_|' 'Screenshots' 'FAQ'
 ```
 In this example, the menu item 'Install & run' will be opened by default.
 
-Options are enclosed by "¤_" and "_¤", where "¤" is the _"[generic currency sign](https://en.wikipedia.org/wiki/Currency_sign_(generic))"_.
+Options are enclosed by "|_" and "_|".
 
 Available options are:
 - open
