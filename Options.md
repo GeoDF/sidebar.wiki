@@ -17,3 +17,5 @@ When true, all menus will be opened by default.
 
 ## Size
 The size of your menu items.
+
+Value: 1, 2, 3, 4, or 5.
