@@ -2,14 +2,14 @@
 The title of your menu.
 
 # Pages
-The pages you want in your menu, quoted and separated by one space.
+The pages of your wiki you want to see in the menu, quoted and separated by one space.
 
 Example:
 ```
 'Install & run' 'Screenshots' 'FAQ'
 ```
 
-You can also define some options _by menu item_:
+You can also define some options **_by menu item_**:
 
 Example:
 ```
@@ -17,11 +17,11 @@ Example:
 ```
 In this example, the menu item 'Install & run' will be opened by default.
 
-Options are enclosed by "|_" and "_|".
+Options are enclosed by "**|\_**" and "**\_|**".
 
 Available options are:
-- open
-- close
+- **open**
+- **close**
 
 # Footer
 A footer for your menu.
