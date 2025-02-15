@@ -1,5 +1,5 @@
 <h3>
-<details open><summary>[[Options]]</summary>
+<details><summary>[[Options]]</summary>
 
 - [Title](Options#title)
 - [Pages](Options#pages)
