@@ -8,5 +8,9 @@
 - [Size](Options#size)
 
 </details>
-- [[FAQ]]
+<details open><summary>[[FAQ]]</summary>
+
+
+
+</details>
 </h3>
