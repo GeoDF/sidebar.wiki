@@ -1,7 +1,7 @@
-## Title
+# Title
 The title of your menu.
 
-## Pages
+# Pages
 The pages you want in your menu, quoted and separated by one space.
 
 Example:
@@ -23,13 +23,13 @@ Available options are:
 - open
 - close
 
-## Footer
+# Footer
 A footer for your menu.
 
-## Opened
+# Opened
 When true, all menus will be opened by default.
 
-## Size
+# Size
 The size of your menu items.
 
 Value: 1, 2, 3, 4, or 5.
