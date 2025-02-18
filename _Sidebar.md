@@ -1,4 +1,3 @@
-<h3>
 <details><summary>[[Options]]</summary>
 
 - [Title](Options#title)
@@ -13,4 +12,3 @@
 
 
 </details>
-</h3>
