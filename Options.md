@@ -23,11 +23,16 @@ Available options are:
 - **open**
 - **close**
 
+> [!TIP]
+> If you leave all options blank, sidebar will take all your wiki pages.
+> 
+> If you completed the **Pages** option once, your menu was saved, and you can leave "Pages" blank, until you want to change the order or the opened/closed option of one page.
+
 # Footer
 A footer for your menu.
 
 # Opened
-When true, all menus will be opened by default.
+When true, all menus will be opened by default _(except those with the **close** option)_.
 
 # Size
 The size of your menu items.
