@@ -1,3 +1,10 @@
+<h3>
+<details open><summary>[[Install & run]]</summary>
+
+- [Installation](Install-&-run#installation)
+- [Usage](Install-&-run#usage)
+
+</details>
 <details><summary>[[Options]]</summary>
 
 - [Title](Options#title)
@@ -12,3 +19,4 @@
 
 
 </details>
+</h3>
