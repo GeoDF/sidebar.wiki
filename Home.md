@@ -11,9 +11,9 @@ The built-in Github sidebar shows all pages, unordered. The **Sidebar menu** act
 - the order of these pages.
 - if one page is shown with opened or closed submenu.
 
-The generated menu is very simple, to preserve compatibility with Github's stuff, including themes. It's markdown. So, you can use **sidebar** to create or update your wiki's menu, and edit it very easily after:
+The generated menu is very simple, to preserve compatibility with Github's stuff, including themes. It's markdown. So, you can use **sidebar** to create or update your wiki's menu, and edit it very easily after.
 
-![sidebar_menu](https://github.com/user-attachments/assets/e5a6b380-1094-4028-84e6-21acf0e62dcf)
+
 
 
 
