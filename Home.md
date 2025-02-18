@@ -1,6 +1,6 @@
 # Welcome to the **sidebar** wiki !
 
-## The built-in Github sidebar shows all pages, unordered:
+### The built-in Github sidebar shows all pages, unordered:
 
 ![github_menu](https://github.com/user-attachments/assets/472b7c90-6e8b-472b-a2db-b0c1a15582f7)
 
