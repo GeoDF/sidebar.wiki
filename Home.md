@@ -1,8 +1,8 @@
 # Welcome to the **sidebar** wiki !
 
-### The built-in Github sidebar shows all pages, unordered:
+The built-in Github sidebar shows all pages, unordered. The **Sidebar menu** action create/update a customized and ordered sidebar's menu:
 
-![github_menu](https://github.com/user-attachments/assets/472b7c90-6e8b-472b-a2db-b0c1a15582f7)
+![compare_menu](https://github.com/user-attachments/assets/77e65485-b318-4748-bd37-a353bd6c10b0)
 
 
 ## This action create or update a customized sidebar where you can choose:
