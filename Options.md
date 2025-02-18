@@ -6,14 +6,14 @@ The pages of your wiki you want to see in the menu, quoted and separated by one 
 
 Example:
 ```
-'Install & run' 'Screenshots' 'FAQ'
+'Install & run' 'Options' 'FAQ'
 ```
 
 You can also define some options **_by menu item_**:
 
 Example:
 ```
-'Install & run|_open_|' 'Screenshots' 'FAQ'
+'Install & run|_open_|' 'Options' 'FAQ'
 ```
 In this example, the menu item 'Install & run' will be opened by default.
 
