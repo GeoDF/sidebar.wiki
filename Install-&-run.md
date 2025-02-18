@@ -2,7 +2,7 @@
 
 Sidebar is a github action. To use it:
 
-1. Copy and customize [GeodF/sidebar/.github/workflows/update_wiki_sidebar.yml](../.github/workflows/update_wiki_sidebar.yml) in the **.github/workflows** directory of your repository.
+1. Copy [GeodF/sidebar/.github/workflows/update_wiki_sidebar.yml](../.github/workflows/update_wiki_sidebar.yml) in the **.github/workflows** directory of your repository.
 
 Then, it will be displayed as a new action in your Actions menu:
 
